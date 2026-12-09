@@ -189,7 +189,7 @@ export const tests = {
     t.assert.deepEqual([...r2.types], ['shortcut']);
     // Où cliquer : maquette de Live 11 (Master, pas de Scale)
     await page.go('#/certifquiz?m=click');
-    t.assert.match(await page.locator('.lm').first().innerText(), /Master/, 'maquette de Live 11 (piste Master)');
+    t.assert.match(await page.locator('.lm').first().innerText(), /Ableton Live 11/, 'maquette de Live 11');
     const r3 = await playSeries(page, t);
     t.assert.deepEqual([...r3.types], ['live']);
     // Procédure : remettre les étapes dans l'ordre (faux puis juste)
