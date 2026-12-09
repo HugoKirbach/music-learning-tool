@@ -25,7 +25,8 @@ jobs:
       - run: npm test
 
   e2e:
-    runs-on: ubuntu-latest
+    # Playwright 1.56 ne s'installe pas sur Ubuntu 26.04 (devenu ubuntu-latest) : on reste en 24.04
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
