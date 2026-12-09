@@ -2,8 +2,17 @@
 import { el, modal } from './ui.js';
 import { getState, update } from './store.js';
 
-export const APP_VERSION = '4.2';
+export const APP_VERSION = '4.3';
 export const CHANGELOG = [
+  {
+    version: '4.3', date: 'décembre 2026', items: [
+      ['🏅', 'Onglet Certif', 'toute la préparation à la certification Ableton Live (référentiel Live 11) : compte à rebours, niveau estimé par compétence en théorie et en pratique, avec le seuil de 50 % et l’objectif de 75 %.'],
+      ['🏁', 'Examens blancs', '60 questions en 2 h tirées comme le jour J (8 compétences), ou un mini-examen de 20 questions. Chrono, questions marquées, reprise si tu quittes, note par compétence et correction détaillée.'],
+      ['🎯', 'Séries ciblées', '270 questions expliquées : série rapide, une compétence au choix, tes erreurs, les raccourcis du guide (Mac et PC) et « où cliquer » dans une maquette de Live 11.'],
+      ['🧭', 'Pratique dans Live', '33 procédures pas à pas à refaire dans Live (à remettre dans l’ordre, à s’auto-évaluer) et une épreuve pratique blanche : 3 sujets, 2 h, barème par compétence.'],
+      ['📚', 'Fiches de révision', 'chaque compétence avec ses notions clés et les questions du guide corrigées, le tableau des raccourcis, les chiffres à savoir et le jour J.'],
+    ],
+  },
   {
     version: '4.2', date: 'novembre 2026', items: [
       ['🎯', 'Défis du jour', 'trois défis chaque jour (un facile, un moyen, un corsé), les mêmes sur tous tes appareils. Chacun rapporte des boulons ; les trois réussis ouvrent le coffre du jour (boulons et XP en plus).'],
@@ -110,6 +119,7 @@ export const CHANGELOG = [
 const TOUR = [
   { route: '#/learn', title: '🎓 Ton parcours', text: 'Le cœur de l’app. En haut, ta journée : objectif du jour, série et révisions dues. En dessous, le chemin : touche le prochain rond pour commencer.' },
   { route: '#/learn', title: '🎵 Un morceau par leçon', text: 'Chaque bonne réponse ajoute une piste à ton morceau, que tu écoutes à la fin. Chaque unité a son guide ; « Sauter ici » te fait passer un test pour aller plus loin.' },
+  { route: '#/certif', title: '🏅 Certif', text: 'Ta préparation à la certification Ableton Live : examens blancs chronométrés, séries par compétence, procédures à refaire dans Live et fiches de révision.' },
   { route: '#/home', title: '🧩 Extras', text: 'Tout ce qui est en plus du parcours, optionnel : jeux, ateliers libres, carnet d’idées et session express.' },
   { route: '#/play', title: '🎮 Jouer', text: 'Tous les jeux au même endroit : Nuit au club avec ou sans le son, Piano Rush, Pad Rush, oreille et révisions.' },
   { route: '#/club?silent=1', title: '🔇 Sans le son', text: 'Des mini-jeux 100 % visuels pour progresser là où tu ne peux pas mettre le son : grilles, accords, calcul, structure, réglages.' },

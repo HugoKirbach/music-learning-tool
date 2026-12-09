@@ -425,7 +425,7 @@ export function visual(v, { live = false } = {}) {
     case 'roll': return miniRoll(v);
     case 'chain': return chain(v.items);
     case 'keycaps': return el('div.lvis.center', keycaps(v.keys));
-    case 'live': return liveMock({ show: v.show, hl: v.hl }).node;
+    case 'live': return liveMock({ show: v.show, hl: v.hl, version: v.version }).node;
     default: return null;
   }
 }

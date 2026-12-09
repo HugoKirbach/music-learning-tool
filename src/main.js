@@ -20,6 +20,10 @@ import { initShortcuts, resetViewKeys, showShortcutHelp } from './shortcuts.js';
 const ROUTES = {
   learn: () => import('./views/learn.js'),
   lesson: () => import('./views/lesson.js'),
+  certif: () => import('./views/certif.js'),
+  certifquiz: () => import('./views/certifquiz.js'),
+  certifprac: () => import('./views/certifprac.js'),
+  certifmemo: () => import('./views/certifmemo.js'),
   home: () => import('./views/home.js'),
   play: () => import('./views/play.js'),
   create: () => import('./views/create.js'),
@@ -282,7 +286,7 @@ const claimsOf = (s) => { const d = s.days?.[dayKey()] || {}; return { ids: Obje
 let claimsSeen = claimsOf(getState());
 subscribe((s) => {
   const now = claimsOf(s);
-  if (currentId !== 'lesson') {
+  if (currentId !== 'lesson' && currentId !== 'certifquiz') {
     const fresh = now.ids.filter((id) => !claimsSeen.ids.includes(id)).map(challengeById).filter(Boolean);
     // Le coffre d'abord (un seul message avec le total), sinon un message par défi
     if (now.chest && !claimsSeen.chest) toast(`🎁 Coffre du jour ouvert ! Les 3 défis sont réussis · +${fresh.reduce((a, c) => a + c.bolts, CHEST_BOLTS)} ${BOLT}`, 'good', 5000);

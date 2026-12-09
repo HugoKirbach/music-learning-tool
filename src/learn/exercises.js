@@ -563,7 +563,7 @@ function synthEx(item, api) {
 // ---------- Maquette de Live ----------
 function live(item, api) {
   let sel = null;
-  const mock = liveMock({ show: item.show, onZone: (z) => { sel = z; mock.select(z); api.setReady(true); } });
+  const mock = liveMock({ show: item.show, version: item.version, onZone: (z) => { sel = z; mock.select(z); api.setReady(true); } });
   return {
     node: el('div.ex-live', mock.node),
     value: () => sel,

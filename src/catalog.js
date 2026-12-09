@@ -8,12 +8,14 @@
 export const TABS = [
   { id: 'home', icon: '🧩', label: 'Extras', hubs: ['home', 'play', 'create', 'notebook'] },
   { id: 'learn', icon: '🎓', label: 'Apprendre', hubs: ['learn'], main: true },
+  { id: 'certif', icon: '🏅', label: 'Certif', hubs: ['certif'] },
   { id: 'profile', icon: '👤', label: 'Profil', hubs: ['profile'] },
 ];
 
 /** Pages-carrefours. `also` : écrans rattachés (bouton retour vers le carrefour). */
 export const HUBS = [
   { id: 'learn', icon: '🎓', label: 'Apprendre', also: ['lesson'] },
+  { id: 'certif', icon: '🏅', label: 'Certif', also: ['certifquiz', 'certifprac', 'certifmemo'] },
   { id: 'home', icon: '🧩', label: 'Extras', also: ['program', 'review', 'listen'] },
   { id: 'play', icon: '🎮', label: 'Jouer', also: ['rush', 'pads', 'club', 'ear', 'callresponse'] },
   { id: 'create', icon: '🎛️', label: 'Créer', also: ['labs', 'beat', 'chords', 'melody', 'basslab', 'hum', 'synth', 'mixdown', 'arrange', 'remix', 'critique', 'atlas', 'studio', 'path', 'project', 'challenge', 'tools'] },
@@ -72,6 +74,13 @@ export const SCREENS = [
   { id: 'notebook', href: '#/notebook', emoji: '📓', name: 'Carnet d’idées', keys: 'idées sauvegarde midi' },
   { id: 'settings', href: '#/settings', emoji: '⚙️', name: 'Réglages', keys: 'compte synchro thème midi audio sauvegarde rappels' },
   { id: 'latency', href: '#/latency', emoji: '⏱️', name: 'Calibrer la latence', keys: 'latence retard bluetooth' },
+  { id: 'certif', href: '#/certif', emoji: '🏅', name: 'Certif Ableton Live : préparation à l’examen', keys: 'certification examen certificat ableton live 11 qcm théorie pratique rs7059 référentiel compétences jury' },
+  { id: 'certifexam', href: '#/certifquiz?m=exam&k=full&new=1', emoji: '🏁', name: 'Certif : examen blanc (60 questions, 2 h)', keys: 'certification examen blanc qcm 60 questions chrono' },
+  { id: 'certifmini', href: '#/certifquiz?m=exam&k=mini&new=1', emoji: '⏱️', name: 'Certif : mini-examen (20 questions)', keys: 'certification mini examen qcm 20 questions' },
+  { id: 'certifkeys', href: '#/certifmemo?s=keys', emoji: '⌨️', name: 'Certif : tableau des raccourcis de Live', keys: 'raccourcis clavier ableton live ctrl cmd certification guide' },
+  { id: 'certifprac', href: '#/certifprac', emoji: '🧭', name: 'Certif : procédures pas à pas dans Live', keys: 'pratique procédure étapes enregistrer exporter warp groove automation repères' },
+  { id: 'certifmock', href: '#/certifprac?m=mock', emoji: '🧪', name: 'Certif : épreuve pratique blanche', keys: 'épreuve pratique blanche examen exercices 2 h' },
+  { id: 'certifmemo', href: '#/certifmemo', emoji: '📚', name: 'Certif : fiches de révision', keys: 'fiches révision notions questions guide jour j barème' },
 ];
 
 export const screenById = (id) => SCREENS.find((s) => s.id === id);

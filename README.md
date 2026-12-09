@@ -13,16 +13,17 @@
 ## Sommaire
 
 1. [Démarrer](#démarrer)
-2. [L'app en 3 onglets](#lapp-en-3-onglets)
+2. [L'app en 4 onglets](#lapp-en-4-onglets)
 3. [🎓 Le parcours](#-le-parcours)
-4. [🎮 Jouer](#-jouer)
-5. [🎛️ Créer](#️-créer)
-6. [📓 Carnet, 👤 Profil et ⚙️ Réglages](#-carnet--profil-et-️-réglages)
-7. [Progresser](#progresser)
-8. [Avec Ableton Live, le MPC et Serum](#avec-ableton-live-le-mpc-et-serum)
-9. [Raccourcis et recherche](#raccourcis-et-recherche)
-10. [Compte, synchro et amis](#compte-synchro-et-amis)
-11. [Technique, tests et mise en ligne](#technique)
+4. [🏅 Certif Ableton Live](#-certif-ableton-live)
+5. [🎮 Jouer](#-jouer)
+6. [🎛️ Créer](#️-créer)
+7. [📓 Carnet, 👤 Profil et ⚙️ Réglages](#-carnet--profil-et-️-réglages)
+8. [Progresser](#progresser)
+9. [Avec Ableton Live, le MPC et Serum](#avec-ableton-live-le-mpc-et-serum)
+10. [Raccourcis et recherche](#raccourcis-et-recherche)
+11. [Compte, synchro et amis](#compte-synchro-et-amis)
+12. [Technique, tests et mise en ligne](#technique)
 
 ---
 
@@ -42,13 +43,14 @@ Câble USB sur le port « Computer » du MPC, mode contrôleur, app ouverte dans
 
 ---
 
-## L'app en 3 onglets
+## L'app en 4 onglets
 
 L'app tourne autour du parcours. Tout le reste est rangé dans **Extras** : optionnel, en plus.
 
 | Onglet | Ce que tu y trouves |
 |---|---|
 | 🎓 **Apprendre** | L'écran d'ouverture. En haut, **aujourd'hui** : l'anneau d'objectif du jour, ta série 🔥, les révisions dues et la prochaine leçon. En dessous, le chemin des unités. |
+| 🏅 **Certif** | La préparation à la **certification Ableton Live** (QCM 2 h + pratique 2 h) : examens blancs, séries par compétence, procédures à refaire dans Live, fiches. Voir [🏅 Certif Ableton Live](#-certif-ableton-live). |
 | 🧩 **Extras** | Tout ce qui est en plus du parcours : **🎮 Jeux** (Nuit au club, Piano Rush, Pad Rush, oreille), **🎛️ Ateliers** (ton idée en cours, les labs, les missions studio), **📓 Carnet** (ce que tu as gardé), et la session express. |
 | 👤 **Profil** | Niveau, série, compétences, styles préférés, collection, amis ; la roue ⚙️ ouvre les **Réglages**. |
 
@@ -101,6 +103,20 @@ Un chemin sinueux d'unités, comme Duolingo : chaque leçon débloque la suivant
 **🔁 Révisions** : une leçon où tu as hésité (2 erreurs ou plus) revient après 1, 3, 7 puis 14 jours ; le compteur « Révisions dues » en haut du parcours lance l'entraînement.
 
 **Comme Duolingo** : barre de progression, « Vérifier » puis bandeau vert ou rouge avec l'explication, les questions ratées reviennent en fin de leçon, série 🔥, XP, couronnes (sans faute 👑), **⏩ Sauter ici** (un test pour aller directement à une unité), **🏋️ S'entraîner** (révision des leçons où tu as hésité). À l'ouverture, l'app te demande ton niveau et peut te faire passer directement le test de l'unité 4 ou 7.
+
+---
+
+## 🏅 Certif Ableton Live
+
+Un onglet pour préparer la certification **« Composer et éditer avec Ableton Live »** (RS7059, référentiel **Live 11**) sur téléphone. Tout suit le *référentiel de compétences* et le *guide de préparation* : 3 champs, 8 compétences, un **QCM de 60 questions en 2 h** (une seule bonne réponse sur 4) puis **3 exercices pratiques en 2 h**. Réussite : **50 % minimum dans chaque compétence**, en théorie et en pratique, et **75 % de moyenne**.
+
+- **Accueil** : compte à rebours (📅 date de l'examen), niveau estimé comme le jury (moyenne pondérée par les poids du référentiel), et pour chaque compétence une barre théorie et une barre pratique avec le seuil de 50 %. Bip désigne ton point faible.
+- **📝 Théorie** : ~270 questions expliquées (avec des captures de la maquette de Live 11).
+  - **Examen blanc** : 60 questions tirées comme le jour J (8 / 7 / 8 / 8 / 8 / 7 / 7 / 7), chrono de 2 h, aucune correction avant la fin, ⚑ questions marquées, grille ☰ pour naviguer, reprise si tu quittes. Résultat par compétence et revue des erreurs. **Mini-examen** : 20 questions en 40 min.
+  - **Séries** façon leçon (correction immédiate) : série rapide, une compétence, **mes erreurs**, **raccourcis** du guide (Mac ⌘ / PC Ctrl, à taper ou à choisir), **où cliquer** dans Live 11. Les questions jamais vues et les erreurs passent en premier.
+- **🎛️ Pratique** : 33 **procédures pas à pas** (étapes, astuces, raccourcis) à refaire dans Live, puis à s'auto-évaluer (😕 / 🙂 / 😎) et à remettre dans l'ordre ; **épreuve pratique blanche** : 3 sujets tirés (configuration et enregistrement · édition audio et MIDI · arrangement, mix et export), chrono de 2 h, consignes à cocher en travaillant sur l'ordinateur, puis auto-correction avec le barème par compétence (100 points).
+- **📚 Révisions** : une fiche par compétence (tâches, notions clés, questions d'exemple du guide avec une réponse modèle), le tableau des raccourcis, les chiffres à savoir (latence, dB, formats, tempo), le jour J et les différences Live 11 / Live 12.
+- La progression de la certif est synchronisée avec ton compte comme le reste ; un examen blanc en cours reste sur l'appareil.
 
 ---
 
@@ -192,7 +208,7 @@ Une boucle qui te suit d'un atelier à l'autre : style, tempo, tonalité, batter
 - **🔍 Recherche rapide** : `Ctrl + K` (ou `/`) sur PC, bouton 🔍 sur téléphone. Elle trouve un atelier, un style, une mission studio, un niveau de Piano Rush / Pad Rush ou une rubrique des réglages en quelques lettres (sans se soucier des accents) ; ↑ ↓ puis Entrée.
 - **Lecture** : `Espace` lecture / stop (ta boucle, la question du quiz, ou TAP dans la boîte à outils), `1`-`4` couper batterie / basse / accords / mélodie, `+` / `−` tempo, `←` / `→` mesure ou accord.
 - **Quiz** : `1`-`9` réponses, `Entrée` question suivante.
-- **Aller à** (Maj + lettre) : H Apprendre (parcours), L Extras, E Jouer, C Créer, S lancer une session, J Piano Rush, D Pad Rush, N Nuit au club, O Oreille, B Beat, A Accords, M Mélodie, G Basse, Y Synthé, R Arranger, X Remix, T Compétences, K Carnet, P Profil. `?` affiche l'aide, `Échap` ferme. Les lettres seules restent au piano.
+- **Aller à** (Maj + lettre) : H Apprendre (parcours), L Extras, E Jouer, C Créer, S lancer une session, J Piano Rush, D Pad Rush, N Nuit au club, O Oreille, B Beat, A Accords, M Mélodie, G Basse, Y Synthé, R Arranger, X Remix, T Compétences, K Carnet, P Profil, Q Certif. `?` affiche l'aide, `Échap` ferme. Les lettres seules restent au piano.
 
 ---
 
@@ -216,6 +232,7 @@ Une boucle qui te suit d'un atelier à l'autre : style, tempo, tonalité, batter
 index.html, styles.css, sw.js, manifest.webmanifest
 src/main.js        routeur, barre du haut, onglets
 src/views/learn.js, lesson.js   le parcours (carte) et le lecteur de leçon
+src/views/certif*.js  l'onglet Certif (accueil, QCM et examens blancs, pratique, fiches) ; src/core/certif.js : tirage, notes, niveau ; src/data/certif*.js : référentiel, questions, procédures
 src/learn/         exercices interactifs, maquette d'Ableton Live, clavier 3D, sons et dessins des leçons
 src/core/course.js progression du parcours, construction des leçons, vérification des réponses (coursegen.js : générateurs d'exercices)
 src/data/course*.js le contenu du parcours (5 parties, 18 unités) ; ableton.js : zones de Live et raccourcis

@@ -52,6 +52,7 @@ export const LIVE_ZONES = {
   solo: { name: 'Solo', part: 'session', desc: 'S : n’écouter que cette piste.' },
   arm: { name: 'Armement (Arm)', part: 'session', desc: 'Le rond rouge : la piste reçoit ton clavier et s’enregistrera.' },
   'main-track': { name: 'Piste Main', part: 'session', desc: 'La sortie générale (appelée Master avant Live 12) : le limiteur se met ici.' },
+  'master-track': { name: 'Piste Master', part: 'session', desc: 'Live 11 : la sortie générale (renommée Main dans Live 12). C’est elle qu’on exporte, et son potard Cue règle le métronome et la pré-écoute.' },
   // Vue Arrangement
   ruler: { name: 'Règle des mesures', part: 'arrangement', desc: 'Les numéros de mesure : clique pour placer la tête de lecture.' },
   'loop-brace': { name: 'Loop brace', part: 'arrangement', desc: 'Le crochet au-dessus de la règle : la zone qui boucle. Ctrl/Cmd+L l’active ou la coupe.' },
@@ -148,5 +149,6 @@ export function comboFromEvent(e) {
 export function comboLabel(keys, mac = false) {
   return keys.split('+').map((k) => ({
     Mod: mac ? '⌘ Cmd' : 'Ctrl', Alt: mac ? '⌥ Option' : 'Alt', Shift: mac ? '⇧ Shift' : 'Maj', Space: 'Espace', Tab: 'Tab ⇥',
+    Backspace: mac ? '⌫ Delete' : '⌫ Retour', Delete: 'Suppr',
   }[k] || k));
 }

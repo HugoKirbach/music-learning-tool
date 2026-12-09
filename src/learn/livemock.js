@@ -1,4 +1,4 @@
-// Maquette simplifiée de l'interface d'Ableton Live 12, pour apprendre où cliquer.
+// Maquette simplifiée de l'interface d'Ableton Live 12 (ou 11 : version: 11), pour apprendre où cliquer.
 // Chaque élément cliquable porte data-zone (voir LIVE_ZONES dans src/data/ableton.js).
 import { el } from '../ui.js';
 import { LIVE_ZONES } from '../data/ableton.js';
@@ -49,7 +49,7 @@ const TRACKS = [
   { name: '3 Keys', color: '#81c784', clips: [null, 'Chords', null] },
 ];
 
-function session() {
+function session(v12 = true) {
   const col = (t, i) => el('div.lm-track',
     z('track-title', 'span.lm-title', { style: { '--c': t.color } }, t.name),
     t.clips.map((c, s) => (c
@@ -70,7 +70,7 @@ function session() {
       z('volume', 'span.lm-fader', {}, el('i.lm-meter', { style: { '--m': 0.3 } }), el('b', { style: { '--v': 0.6 } }), el('small', '-6.0')),
       el('span.lm-btns', z('activator', 'span.lm-act', {}, 'A'), z('solo', 'span.lm-solo', {}, 'S'))),
     el('div.lm-track.main',
-      z('main-track', 'span.lm-title', { style: { '--c': '#b0bec5' } }, 'Main'),
+      v12 ? z('main-track', 'span.lm-title', { style: { '--c': '#b0bec5' } }, 'Main') : z('master-track', 'span.lm-title', { style: { '--c': '#b0bec5' } }, 'Master'),
       [1, 2, 3].map((n) => z('scene-launch', 'span.lm-scene', {}, el('b', '▶'), `Scène ${n}`)),
       el('span.lm-io.empty'),
       z('stop-all', 'span.lm-stopall', {}, '■ Stop'),
@@ -98,13 +98,13 @@ function arrangement() {
       el('span.lm-ahdr.sub', '↳ Automation')));
 }
 
-function clipView() {
+function clipView(v12 = true) {
   const ns = [[0, 4, 2], [2, 7, 2], [4, 9, 2], [8, 7, 4], [12, 4, 2]];
   return el('div.lm-detail.clip',
     el('div.lm-props',
       el('b.lm-ptitle', 'Clip'),
       z('clip-loop', 'span.lm-pbox', {}, el('small', 'Start  1.1.1'), el('small', 'End  2.1.1'), el('small', 'Loop ✓  Length 1.0.0')),
-      z('scale', 'span.lm-pbox.scale', {}, el('small', 'Scale Mode ✓'), el('small', 'A  Minor'))),
+      v12 ? z('scale', 'span.lm-pbox.scale', {}, el('small', 'Scale Mode ✓'), el('small', 'A  Minor')) : null),
     el('div.lm-editor',
       el('div.lm-etop', z('fold', 'span.lm-btn.txt', {}, 'Fold'), el('small', 'Notes')),
       el('div.lm-erow',
@@ -113,11 +113,11 @@ function clipView() {
       z('velocity-lane', 'span.lm-vel', {}, ns.map(([s], i) => el('i', { style: { left: `${(s / 16) * 100}%`, height: `${[90, 55, 75, 100, 45][i]}%` } })))));
 }
 
-function deviceView() {
+function deviceView(v12 = true) {
   return el('div.lm-detail.device',
     el('div.lm-rack',
       z('macros', 'span.lm-macros', {}, ['Cutoff', 'Reso', 'Attack', 'Space'].map((n, i) => knob(null, n, [0.6, 0.2, 0.1, 0.4][i]))),
-      z('instrument', 'span.lm-dev.inst', {}, el('b', 'Drift'), el('span.lm-knobs', knob(null, 'Shape', 0.4), knob(null, 'Freq', 0.7), knob(null, 'Res', 0.2)))),
+      z('instrument', 'span.lm-dev.inst', {}, el('b', v12 ? 'Drift' : 'Simpler'), el('span.lm-knobs', knob(null, 'Shape', 0.4), knob(null, 'Freq', 0.7), knob(null, 'Res', 0.2)))),
     z('eq', 'span.lm-dev', {}, el('b', 'EQ Eight'), el('span.lm-svg', { html: '<svg viewBox="0 0 100 32" preserveAspectRatio="none"><path d="M0,22 C20,30 25,16 50,16 S80,10 100,14" fill="none" stroke="#ffb84d" stroke-width="2"/></svg>' })),
     z('compressor', 'span.lm-dev', {}, el('b', 'Compressor'), el('span.lm-knobs', knob(null, 'Thresh', 0.6), knob(null, 'Ratio', 0.4))),
     z('drop-zone', 'span.lm-drop', {}, 'Glisse des effets audio ici'));
@@ -126,17 +126,19 @@ function deviceView() {
 const PARTS = { control: controlBar, browser, session, arrangement, clip: clipView, device: deviceView };
 
 /**
- * Maquette de Live. show : parties à afficher ; hl : zone à éclairer ; onZone(zone) : rend la maquette cliquable.
+ * Maquette de Live. show : parties à afficher ; hl : zone à éclairer ; onZone(zone) : rend la maquette cliquable ;
+ * version : 12 (par défaut) ou 11 (piste Master, pas de Scale Mode dans les clips).
  * @returns {{ node: HTMLElement, select(zone), mark(zone, cls) }}
  */
-export function liveMock({ show = ['control', 'session'], hl = null, onZone = null } = {}) {
+export function liveMock({ show = ['control', 'session'], hl = null, onZone = null, version = 12 } = {}) {
+  const v12 = version >= 12;
   const main = show.filter((p) => ['session', 'arrangement'].includes(p));
   const det = show.filter((p) => ['clip', 'device'].includes(p));
   const win = el('div.lm-win',
-    el('div.lm-titlebar', el('i'), el('i'), el('i'), el('span', 'Ableton Live 12 — Mon set')),
+    el('div.lm-titlebar', el('i'), el('i'), el('i'), el('span', `Ableton Live ${v12 ? 12 : 11} — Mon set`)),
     show.includes('control') ? controlBar() : null,
-    show.includes('browser') || main.length ? el('div.lm-body', show.includes('browser') ? browser() : null, main.map((p) => PARTS[p]())) : null,
-    det.map((p) => PARTS[p]()));
+    show.includes('browser') || main.length ? el('div.lm-body', show.includes('browser') ? browser() : null, main.map((p) => PARTS[p](v12))) : null,
+    det.map((p) => PARTS[p](v12)));
   const node = el('div.lm' + (onZone ? '.clickable' : ''), win);
   const zones = [...win.querySelectorAll('[data-zone]')];
   if (hl) zones.filter((n) => n.dataset.zone === hl).forEach((n) => n.classList.add('lm-hl'));
