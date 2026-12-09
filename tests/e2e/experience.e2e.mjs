@@ -81,7 +81,7 @@ export const tests = {
     t.assert.ok(await page.locator('.modal-card summary:has-text("Version 4.1")').count(), 'nouveautés précédentes repliées');
     await page.tap('text=🧭 Visite guidée');
     const seen = [];
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 12; i++) {
       await page.waitForTimeout(1200);
       const btn = page.locator('.tour-bubble button.primary');
       if (!(await btn.count())) break;
@@ -92,7 +92,7 @@ export const tests = {
       t.assert.equal(await page.locator('text=Choisis ton pseudo').count(), 0, 'pseudo demandé pendant la visite');
       await btn.tap();
     }
-    t.assert.equal(seen.length, 9, seen.join(' '));
+    t.assert.equal(seen.length, 10, seen.join(' '));
     t.assert.equal(await page.locator('.tour-bubble').count(), 0);
   },
 };

@@ -4,9 +4,10 @@
 const unlockTo = (page, id) => page.evaluate(async (stop) => {
   const m = await import('/src/store.js');
   const c = await import('/src/core/course.js');
+  const w = await import('/src/whatsnew.js');
   const done = {};
   for (const n of c.NODES) { if (n.id === stop) break; if (c.isRequired(n)) done[n.id] = { d: '2026-11-01', n: 1, best: 90 }; }
-  m.update((s) => { s.course = { done }; s.settings.seenVersion = '4.2'; });
+  m.update((s) => { s.course = { done }; s.settings.seenVersion = w.APP_VERSION; });
 }, id);
 
 const item = (page) => page.evaluate(() => window.__bfLesson?.item() || null);
@@ -291,7 +292,7 @@ export const tests = {
     await page.locator('.lesson-end a', { hasText: 'Continuer' }).click(); await page.waitForTimeout(400);
     t.assert.equal(await page.locator('.lh-tile.review.due').count(), 0);
     // Navigation : le parcours d'abord, le reste dans Extras
-    t.assert.deepEqual(await page.locator('.nav-item .nav-label').allInnerTexts(), ['Extras', 'Apprendre', 'Profil', 'Rechercher', 'Raccourcis']);
+    t.assert.deepEqual(await page.locator('.nav-item .nav-label').allInnerTexts(), ['Extras', 'Apprendre', 'Certif', 'Profil', 'Rechercher', 'Raccourcis']);
     await page.locator('.learn-extras').click(); await page.waitForTimeout(400);
     t.assert.match(page.url(), /#\/home$/);
     t.assert.deepEqual(await page.locator('.extras-hub b').allInnerTexts(), ['Jeux', 'Ateliers', 'Carnet']);
