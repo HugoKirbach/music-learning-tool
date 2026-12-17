@@ -204,10 +204,11 @@ export function render(root, params) {
       el('div', el('h1', '🧩 Extras'), el('p.sub', phone ? `En plus du parcours, quand tu veux · niveau ${lv}` : `${hello} ! Tout ce qui est en plus du parcours : optionnel, à picorer quand tu veux · niveau ${lv} · ${titleFor(lv)}`)),
       el('button.btn.hub-search', { type: 'button', onclick: () => openSearch(), 'aria-label': 'Rechercher un jeu, un atelier, un style…' }, '🔍')),
     courseBanner,
-    el('nav.extras-hub', { 'aria-label': 'Les extras' },
+    el('nav.extras-hub.four', { 'aria-label': 'Les extras' },
       el('a', { href: '#/play' }, el('span', { 'aria-hidden': 'true' }, '🎮'), el('b', 'Jeux'), el('small', 'Club, Piano Rush, Pad Rush, oreille')),
       el('a', { href: '#/create' }, el('span', { 'aria-hidden': 'true' }, '🎛️'), el('b', 'Ateliers'), el('small', 'Beat, accords, mélodie, synthé')),
-      el('a', { href: '#/notebook' }, el('span', { 'aria-hidden': 'true' }, '📓'), el('b', 'Carnet'), el('small', 'Tes idées gardées'))),
+      el('a', { href: '#/notebook' }, el('span', { 'aria-hidden': 'true' }, '📓'), el('b', 'Carnet'), el('small', 'Tes idées gardées')),
+      el('a', { href: '#/certif' }, el('span', { 'aria-hidden': 'true' }, '🏅'), el('b', 'Certif'), el('small', 'Révisions de la certif Live'))),
     // Téléphone : les jeux d'abord (accessibles sans défiler) ; PC : la session et le studio d'abord
     ...(phone
       ? [playSection, todaySection, captureCard, createSection, resume, day]

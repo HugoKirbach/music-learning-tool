@@ -15,15 +15,16 @@
 1. [Démarrer](#démarrer)
 2. [L'app en 4 onglets](#lapp-en-4-onglets)
 3. [🎓 Le parcours](#-le-parcours)
-4. [🏅 Certif Ableton Live](#-certif-ableton-live)
-5. [🎮 Jouer](#-jouer)
-6. [🎛️ Créer](#️-créer)
-7. [📓 Carnet, 👤 Profil et ⚙️ Réglages](#-carnet--profil-et-️-réglages)
-8. [Progresser](#progresser)
-9. [Avec Ableton Live, le MPC et Serum](#avec-ableton-live-le-mpc-et-serum)
-10. [Raccourcis et recherche](#raccourcis-et-recherche)
-11. [Compte, synchro et amis](#compte-synchro-et-amis)
-12. [Technique, tests et mise en ligne](#technique)
+4. [🎛️ Coach Serum & mix](#️-coach-serum--mix)
+5. [🏅 Certif Ableton Live](#-certif-ableton-live)
+6. [🎮 Jouer](#-jouer)
+7. [🎛️ Créer](#️-créer)
+8. [📓 Carnet, 👤 Profil et ⚙️ Réglages](#-carnet--profil-et-️-réglages)
+9. [Progresser](#progresser)
+10. [Avec Ableton Live, le MPC et Serum](#avec-ableton-live-le-mpc-et-serum)
+11. [Raccourcis et recherche](#raccourcis-et-recherche)
+12. [Compte, synchro et amis](#compte-synchro-et-amis)
+13. [Technique, tests et mise en ligne](#technique)
 
 ---
 
@@ -50,8 +51,8 @@ L'app tourne autour du parcours. Tout le reste est rangé dans **Extras** : opti
 | Onglet | Ce que tu y trouves |
 |---|---|
 | 🎓 **Apprendre** | L'écran d'ouverture. En haut, **aujourd'hui** : l'anneau d'objectif du jour, ta série 🔥, les révisions dues et la prochaine leçon. En dessous, le chemin des unités. |
-| 🏅 **Certif** | La préparation à la **certification Ableton Live** (QCM 2 h + pratique 2 h) : examens blancs, séries par compétence, procédures à refaire dans Live, fiches. Voir [🏅 Certif Ableton Live](#-certif-ableton-live). |
-| 🧩 **Extras** | Tout ce qui est en plus du parcours : **🎮 Jeux** (Nuit au club, Piano Rush, Pad Rush, oreille), **🎛️ Ateliers** (ton idée en cours, les labs, les missions studio), **📓 Carnet** (ce que tu as gardé), et la session express. |
+| 🎛️ **Coach** | Le sound design dans **Serum 2** pas à pas (tutos sur captures, lexique, wavetables, quiz, défis, fiches style) et le **mix & master** de tes morceaux (analyse, corrections, oreille, checklist). Voir [🎛️ Coach Serum & mix](#️-coach-serum--mix). |
+| 🧩 **Extras** | Tout ce qui est en plus du parcours : **🎮 Jeux** (Nuit au club, Piano Rush, Pad Rush, oreille), **🎛️ Ateliers** (ton idée en cours, les labs, les missions studio), **📓 Carnet** (ce que tu as gardé), la **🏅 Certif** (révisions de la certification Live) et la session express. |
 | 👤 **Profil** | Niveau, série, compétences, styles préférés, collection, amis ; la roue ⚙️ ouvre les **Réglages**. |
 
 Sur PC la barre est à gauche, avec 🔍 *Rechercher* et ⌨️ *Raccourcis* ; sur téléphone elle est en bas. Chaque écran a un bouton retour vers sa page (Jeux, Ateliers, Extras, Profil). Les ateliers avancés apparaissent avec ton niveau (*Réglages › Général › Ateliers : Tout afficher* pour tout voir d'un coup).
@@ -106,7 +107,19 @@ Un chemin sinueux d'unités, comme Duolingo : chaque leçon débloque la suivant
 
 ---
 
+## 🎛️ Coach Serum & mix
+
+L'onglet 🎛️ Coach réunit Serum Coach dans BeatForge, avec le même Bip, les mêmes XP et la même synchro.
+
+- **Tutos pas à pas** : chaque étape surligne la zone de Serum 2 sur une capture, avec le réglage, la valeur et le pourquoi ; sons avant/après, notes, niveau d'explication réglable. Le tuto « basse donk Hard House » est inclus.
+- **Lexique** de chaque zone de l'interface, glossaire et 289 wavetables à chercher.
+- **Entraînement** : parcours en 8 modules, quiz sur les captures, défis de sound design (un par semaine) et fiches Hard House, Hard Groove, Hard Trance.
+- **Mix & master** : analyse de ton morceau dans le navigateur (LUFS, true peak, clipping, grave mono, résonances situées dans le temps et dans tes stems, comparaison à une référence ou à ton profil de genre), visuel cliquable, guide en 11 étapes, oreille de mixeur et checklist d'export.
+- **Avec Claude** : générer un tuto pour un nouveau son se fait sur la page à part [Serum Coach](https://claude.ai/artifact/14e3dtwFRLnp8kkTrMSmwC), avec **le compte Claude de chaque visiteur** (jamais celui de l'auteur). Le bouton « Exporter vers BeatForge » donne un fichier ou un texte à importer dans l'onglet Coach. L'import ne garde que du texte.
+
 ## 🏅 Certif Ableton Live
+
+La Certif est rangée dans 🧩 **Extras** (plus dans la barre principale).
 
 Un onglet pour préparer la certification **« Composer et éditer avec Ableton Live »** (RS7059, référentiel **Live 11**) sur téléphone. Tout suit le *référentiel de compétences* et le *guide de préparation* : 3 champs, 8 compétences, un **QCM de 60 questions en 2 h** (une seule bonne réponse sur 4) puis **3 exercices pratiques en 2 h**. Réussite : **50 % minimum dans chaque compétence**, en théorie et en pratique, et **75 % de moyenne**.
 
@@ -232,6 +245,7 @@ Une boucle qui te suit d'un atelier à l'autre : style, tempo, tonalité, batter
 index.html, styles.css, sw.js, manifest.webmanifest
 src/main.js        routeur, barre du haut, onglets
 src/views/learn.js, lesson.js   le parcours (carte) et le lecteur de leçon
+src/views/coach.js, serum*.js, mixmaster.js  l'onglet Coach ; src/core/mixmaster.js : analyse audio ; src/core/serumstate.js : import et fusion ; src/data/serumcoach.js : contenu ; assets/serum : captures et sonssrc/views/certif*.js  l'onglet Certif
 src/views/certif*.js  l'onglet Certif (accueil, QCM et examens blancs, pratique, fiches) ; src/core/certif.js : tirage, notes, niveau ; src/data/certif*.js : référentiel, questions, procédures
 src/learn/         exercices interactifs, maquette d'Ableton Live, clavier 3D, sons et dessins des leçons
 src/core/course.js progression du parcours, construction des leçons, vérification des réponses (coursegen.js : générateurs d'exercices)

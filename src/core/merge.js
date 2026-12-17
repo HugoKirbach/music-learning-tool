@@ -1,5 +1,6 @@
 import { mergeCourse } from './coursemerge.js';
 import { mergeCertif } from './certif.js';
+import { mergeSerum } from './serumstate.js';
 // Fusion de deux sauvegardes (deux appareils modifiés hors-ligne) : rien de ce qui a été gagné n'est perdu.
 // Cumulatif (XP, jours, badges, carnet, records…) → union / maximum. Le reste (idée en cours, réglages…) → la version la plus récente.
 
@@ -30,7 +31,7 @@ function unionBy(a = [], b = [], key, deleted = new Set()) {
 }
 
 export function isPristine(s) {
-  return !s || ((s.xp || 0) === 0 && !(s.notebook || []).length && !Object.keys(s.days || {}).length && !Object.keys(s.certif?.q || {}).length && !s.certif?.date);
+  return !s || ((s.xp || 0) === 0 && !(s.notebook || []).length && !Object.keys(s.days || {}).length && !Object.keys(s.certif?.q || {}).length && !s.certif?.date && !(s.serum?.tutos || []).length);
 }
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -88,6 +89,7 @@ export function mergeStates(local, remote, base = null) {
   // Parcours « Apprendre » : leçons faites des deux côtés, meilleurs scores
   if (local.course || remote.course) out.course = mergeCourse(older.course, newer.course);
   if (local.certif || remote.certif) out.certif = mergeCertif(older.certif, newer.certif);
+  if (local.serum || remote.serum) out.serum = mergeSerum(older.serum, newer.serum);
   out.cards = { ...(newer.cards || {}), ...(older.cards || {}) };
   for (const [k, v] of Object.entries(newer.cards || {})) if (!out.cards[k] || v < out.cards[k]) out.cards[k] = v;
   out.certs = { ...(newer.certs || {}), ...(older.certs || {}) };

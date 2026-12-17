@@ -51,7 +51,7 @@ async function playSeries(page, t, { wrongFirst = false } = {}) {
 export const tests = {
   'certif : hub, onglet, date d’examen et fiches (mobile)': async (t) => {
     const page = await t.open({ device: 'mobile', route: '#/certif' });
-    t.assert.equal(await page.locator('.nav-item.active .nav-label').innerText(), 'Certif');
+    t.assert.equal(await page.locator('.nav-item.active .nav-label').innerText(), 'Extras', 'la Certif est rangée dans Extras');
     t.assert.equal(await page.locator('.cf-comp').count(), 8, '8 compétences du référentiel');
     t.assert.match(await page.locator('.cf-hero').innerText(), /Fixer la date/);
     // Date de l'examen dans 12 jours

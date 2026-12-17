@@ -7,7 +7,8 @@ export const ROUTES = ['learn', 'bip', 'lesson?id=u1-l1', 'lesson?practice=1', '
   'mixdown', 'remix', 'bilan', 'rush', 'rush?level=house', 'rush?level=synthwave', 'pads', 'pads?level=trap', 'pads?level=triplethats', 'friends',
   'skills', 'placement', 'project', 'critique', 'listen?i=zcassé', 'review', 'progress', 'latency', 'club', 'collection',
   'certif', 'certifquiz?m=train', 'certifquiz?m=train&c=2.4', 'certifquiz?m=keys', 'certifquiz?m=click', 'certifquiz?m=mistakes', 'certifquiz?m=proc&p=p-export', 'certifquiz?m=exam&k=mini&new=1',
-  'certifprac', 'certifprac?p=p-warp', 'certifprac?m=mock', 'certifmemo', 'certifmemo?c=1.1', 'certifmemo?c=3.2', 'certifmemo?s=keys', 'certifmemo?s=nums', 'certifmemo?s=day', 'certifmemo?s=live12'];
+  'certifprac', 'certifprac?p=p-warp', 'certifprac?m=mock', 'certifmemo', 'certifmemo?c=1.1', 'certifmemo?c=3.2', 'certifmemo?s=keys', 'certifmemo?s=nums', 'certifmemo?s=day', 'certifmemo?s=live12',
+  'coach', 'serumtuto', 'serumtuto?id=exemple-donk', 'serumtuto?id=absent', 'serumlex', 'serumlex?tab=gloss', 'serumlex?tab=wt', 'serumlex?g=filter', 'serumtrain', 'serumtrain?tab=quiz', 'serumtrain?tab=defis', 'serumtrain?tab=styles', 'mixmaster', 'mixmaster?tab=guide', 'mixmaster?tab=ear', 'mixmaster?tab=check'];
 
 async function tour(t, device, theme = null) {
   const page = await t.open({ device });

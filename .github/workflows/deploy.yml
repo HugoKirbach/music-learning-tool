@@ -52,7 +52,7 @@ jobs:
       - name: Préparer le site
         run: |
           mkdir _site
-          cp -r index.html styles.css manifest.webmanifest sw.js icons src _site/
+          cp -r index.html styles.css manifest.webmanifest sw.js icons src assets _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

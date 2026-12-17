@@ -6,15 +6,16 @@
  * carnet, session express) est rangé dans « Extras » : optionnel, en plus du parcours.
  */
 export const TABS = [
-  { id: 'home', icon: '🧩', label: 'Extras', hubs: ['home', 'play', 'create', 'notebook'] },
+  { id: 'home', icon: '🧩', label: 'Extras', hubs: ['home', 'play', 'create', 'notebook', 'certif'] },
   { id: 'learn', icon: '🎓', label: 'Apprendre', hubs: ['learn'], main: true },
-  { id: 'certif', icon: '🏅', label: 'Certif', hubs: ['certif'] },
+  { id: 'coach', icon: '🎛️', label: 'Coach', hubs: ['coach'] },
   { id: 'profile', icon: '👤', label: 'Profil', hubs: ['profile'] },
 ];
 
 /** Pages-carrefours. `also` : écrans rattachés (bouton retour vers le carrefour). */
 export const HUBS = [
   { id: 'learn', icon: '🎓', label: 'Apprendre', also: ['lesson'] },
+  { id: 'coach', icon: '🎛️', label: 'Coach Serum & mix', also: ['serumtuto', 'serumlex', 'serumtrain', 'mixmaster'] },
   { id: 'certif', icon: '🏅', label: 'Certif', also: ['certifquiz', 'certifprac', 'certifmemo'] },
   { id: 'home', icon: '🧩', label: 'Extras', also: ['program', 'review', 'listen'] },
   { id: 'play', icon: '🎮', label: 'Jouer', also: ['rush', 'pads', 'club', 'ear', 'callresponse'] },
@@ -74,6 +75,13 @@ export const SCREENS = [
   { id: 'notebook', href: '#/notebook', emoji: '📓', name: 'Carnet d’idées', keys: 'idées sauvegarde midi' },
   { id: 'settings', href: '#/settings', emoji: '⚙️', name: 'Réglages', keys: 'compte synchro thème midi audio sauvegarde rappels' },
   { id: 'latency', href: '#/latency', emoji: '⏱️', name: 'Calibrer la latence', keys: 'latence retard bluetooth' },
+  { id: 'coach', href: '#/coach', emoji: '🎛️', name: 'Coach Serum & mix : tutos, lexique, mastering', keys: 'serum 2 coach tuto sound design donk hoover supersaw mix mastering' },
+  { id: 'serumtuto', href: '#/serumtuto', emoji: '📘', name: 'Serum : mes tutos pas à pas', keys: 'serum tuto étape réglages valeurs basse donk preset' },
+  { id: 'serumlex', href: '#/serumlex', emoji: '🔎', name: 'Serum : lexique de l’interface et wavetables', keys: 'serum interface oscillateur filtre enveloppe lfo matrice effets wavetable glossaire' },
+  { id: 'serumtrain', href: '#/serumtrain', emoji: '🎯', name: 'Serum : parcours, quiz, défis et fiches style', keys: 'serum quiz défi parcours hard house hard groove hard trance fiche style' },
+  { id: 'mixmaster', href: '#/mixmaster', emoji: '🎚️', name: 'Mix & master : analyser mon morceau', keys: 'mix mastering lufs true peak loudness clipping résonance stems eq limiteur club streaming checklist export oreille' },
+  { id: 'mixguide', href: '#/mixmaster?tab=guide', emoji: '🧭', name: 'Mix & master : les étapes dans Ableton', keys: 'étapes mix master ableton kickstart quickclipper youlean' },
+  { id: 'mixcheck', href: '#/mixmaster?tab=check', emoji: '✅', name: 'Checklist avant export', keys: 'export checklist headroom true peak mono phase fade wav mp3' },
   { id: 'certif', href: '#/certif', emoji: '🏅', name: 'Certif Ableton Live : préparation à l’examen', keys: 'certification examen certificat ableton live 11 qcm théorie pratique rs7059 référentiel compétences jury' },
   { id: 'certifexam', href: '#/certifquiz?m=exam&k=full&new=1', emoji: '🏁', name: 'Certif : examen blanc (60 questions, 2 h)', keys: 'certification examen blanc qcm 60 questions chrono' },
   { id: 'certifmini', href: '#/certifquiz?m=exam&k=mini&new=1', emoji: '⏱️', name: 'Certif : mini-examen (20 questions)', keys: 'certification mini examen qcm 20 questions' },

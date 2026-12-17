@@ -2,8 +2,17 @@
 import { el, modal } from './ui.js';
 import { getState, update } from './store.js';
 
-export const APP_VERSION = '4.3';
+export const APP_VERSION = '4.4';
 export const CHANGELOG = [
+  {
+    version: '4.4', date: 'décembre 2026', items: [
+      ['🎛️', 'Onglet Coach', 'Serum Coach rejoint BeatForge : des tutos Serum 2 pas à pas sur les captures de l’interface, avec la valeur et le pourquoi de chaque réglage, les sons avant/après et tes notes. La Certif est rangée dans Extras.'],
+      ['🔎', 'Lexique et entraînement Serum', 'chaque zone de Serum 2 expliquée, 289 wavetables, un parcours en 8 modules, un quiz sur les captures, des défis de sound design et les fiches Hard House, Hard Groove et Hard Trance.'],
+      ['🎚️', 'Mix & master', 'importe ton morceau (et tes stems, une référence) : loudness, true peak, clipping, grave mono, résonances retrouvées dans le temps et dans tes stems, corrections classées pour le club ou le streaming.'],
+      ['👂', 'Oreille de mixeur et checklist', 'reconnais une fréquence boostée, une compression ou un clipping, et vérifie ton export point par point avant de l’envoyer.'],
+      ['✨', 'Avec Claude', 'pour un son que l’app ne connaît pas, Serum Coach (page à part sur claude.ai, avec ton propre compte Claude) écrit le tuto, que tu importes ensuite ici.'],
+    ],
+  },
   {
     version: '4.3', date: 'décembre 2026', items: [
       ['🏅', 'Onglet Certif', 'toute la préparation à la certification Ableton Live (référentiel Live 11) : compte à rebours, niveau estimé par compétence en théorie et en pratique, avec le seuil de 50 % et l’objectif de 75 %.'],
@@ -119,7 +128,7 @@ export const CHANGELOG = [
 const TOUR = [
   { route: '#/learn', title: '🎓 Ton parcours', text: 'Le cœur de l’app. En haut, ta journée : objectif du jour, série et révisions dues. En dessous, le chemin : touche le prochain rond pour commencer.' },
   { route: '#/learn', title: '🎵 Un morceau par leçon', text: 'Chaque bonne réponse ajoute une piste à ton morceau, que tu écoutes à la fin. Chaque unité a son guide ; « Sauter ici » te fait passer un test pour aller plus loin.' },
-  { route: '#/certif', title: '🏅 Certif', text: 'Ta préparation à la certification Ableton Live : examens blancs chronométrés, séries par compétence, procédures à refaire dans Live et fiches de révision.' },
+  { route: '#/coach', title: '🎛️ Coach', text: 'Sound design dans Serum 2 pas à pas (tutos, lexique, quiz, défis) et mix & master de tes morceaux : analyse, corrections, oreille et checklist d’export. La Certif est maintenant dans Extras.' },
   { route: '#/home', title: '🧩 Extras', text: 'Tout ce qui est en plus du parcours, optionnel : jeux, ateliers libres, carnet d’idées et session express.' },
   { route: '#/play', title: '🎮 Jouer', text: 'Tous les jeux au même endroit : Nuit au club avec ou sans le son, Piano Rush, Pad Rush, oreille et révisions.' },
   { route: '#/club?silent=1', title: '🔇 Sans le son', text: 'Des mini-jeux 100 % visuels pour progresser là où tu ne peux pas mettre le son : grilles, accords, calcul, structure, réglages.' },
