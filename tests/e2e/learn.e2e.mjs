@@ -295,7 +295,7 @@ export const tests = {
     t.assert.deepEqual(await page.locator('.nav-item .nav-label').allInnerTexts(), ['Extras', 'Apprendre', 'Coach', 'Profil', 'Rechercher', 'Raccourcis']);
     await page.locator('.learn-extras').click(); await page.waitForTimeout(400);
     t.assert.match(page.url(), /#\/home$/);
-    t.assert.deepEqual(await page.locator('.extras-hub b').allInnerTexts(), ['Jeux', 'Ateliers', 'Carnet']);
+    t.assert.deepEqual(await page.locator('.extras-hub b').allInnerTexts(), ['Jeux', 'Ateliers', 'Carnet', 'Certif']);
   },
 
   'parcours 4.1 : le morceau se construit, Bip réagit, XP qui défile, déblocage animé': async (t) => {
